@@ -290,4 +290,4 @@ This project is a portfolio implementation of a cloud warehouse transformation a
 **Mustaaq Ahmed Khan** — Data Engineer
 
 - [GitHub](https://github.com/khanmustaaq)
-- [Portfolio](https://mustaaq.info)
+
